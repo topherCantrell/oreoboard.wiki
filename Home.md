@@ -20,20 +20,20 @@ Every Zoe program must have an "init" function. This function is called at start
 
 Other functions are called in response to events sent to the board through the serial link. 
 
-<h1>Language Reference</h1>
+# Language Reference
   
-  <h2>VAR and Math</h2>
+## VAR and Math
   
-  <h2>PAUSE(TIME=?)</h2>
+## PAUSE(TIME=?)
      
-  <h2>CONFIGURE(OUT=?, LENGTH=?, HASWHITE=?)</h2>  
+## CONFIGURE(OUT=?, LENGTH=?, HASWHITE=?)
   
-  <h2>DEFINECOLOR(COLOR=?, W=?, R=?, G=?, B=?)</h2>
+## DEFINECOLOR(COLOR=?, W=?, R=?, G=?, B=?)
   
-  <h2>STRIP.SOLID(COLOR=)</h2>
+## STRIP.SOLID(COLOR=)
   
-  <h2>STRIP.SET(PIXEL=, COLOR=)</h2>
+## STRIP.SET(PIXEL=, COLOR=)
   
-  <h2>PATTERN(NUMBER=) { ... }</h2>
+## PATTERN(NUMBER=) { ... }
   
-  <h2>STRIP.PATTERN(X=?, Y=?, PATTERN=?, COLOROFFSET=?)</h2>
+## STRIP.PATTERN(X=?, Y=?, PATTERN=?, COLOROFFSET=?)
