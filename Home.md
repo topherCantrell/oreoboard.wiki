@@ -57,53 +57,53 @@ function init() {
     var x
     var y
 
-	// D3 is the bottom of the robot (center square)
-	configure (out=D3, length=142, hasWhite=true)
+    // D3 is the bottom of the robot (center square)
+    configure (out=D3, length=142, hasWhite=true)
 	
-	// Team Red
-	defineColor(color=0,   W=0, R=0,   G=0,   B=0)  	
-	defineColor(color=1,   W=0, R=10,  G=0,   B=0)
-	defineColor(color=2,   W=0, R=20,  G=0,   B=0)
-	defineColor(color=3,   W=0, R=30,  G=0,   B=0)
-	defineColor(color=4,   W=0, R=40,  G=0,   B=0)
-	defineColor(color=5,   W=0, R=50,  G=0,   B=0)
-	defineColor(color=6,   W=0, R=60,  G=0,   B=0)
-	defineColor(color=7,   W=0, R=70,  G=0,   B=0)
-	defineColor(color=8,   W=0, R=80,  G=0,   B=0)
-	defineColor(color=9,   W=0, R=90,  G=0,   B=0)
-	defineColor(color=10,   W=0, R=100,  G=0,   B=0)
-	defineColor(color=11,   W=0, R=110,  G=0,   B=0)
-	defineColor(color=12,   W=0, R=120,  G=0,   B=0)
-	defineColor(color=13,   W=0, R=130,  G=0,   B=0)
-	defineColor(color=14,   W=0, R=140,  G=0,   B=0)
-	defineColor(color=15,   W=0, R=150,  G=0,   B=0)
+    // Team Red
+    defineColor(color=0,   W=0, R=0,   G=0,   B=0)  	
+    defineColor(color=1,   W=0, R=10,  G=0,   B=0)
+    defineColor(color=2,   W=0, R=20,  G=0,   B=0)
+    defineColor(color=3,   W=0, R=30,  G=0,   B=0)
+    defineColor(color=4,   W=0, R=40,  G=0,   B=0)
+    defineColor(color=5,   W=0, R=50,  G=0,   B=0)
+    defineColor(color=6,   W=0, R=60,  G=0,   B=0)
+    defineColor(color=7,   W=0, R=70,  G=0,   B=0)
+    defineColor(color=8,   W=0, R=80,  G=0,   B=0)
+    defineColor(color=9,   W=0, R=90,  G=0,   B=0)
+    defineColor(color=10,   W=0, R=100,  G=0,   B=0)
+    defineColor(color=11,   W=0, R=110,  G=0,   B=0)
+    defineColor(color=12,   W=0, R=120,  G=0,   B=0)
+    defineColor(color=13,   W=0, R=130,  G=0,   B=0)
+    defineColor(color=14,   W=0, R=140,  G=0,   B=0)
+    defineColor(color=15,   W=0, R=150,  G=0,   B=0)
 	
-	// Team Blue
-	defineColor(color=32,   W=0, B=0,   G=0,   R=0)    
-	defineColor(color=33,   W=0, B=10,  G=0,   R=0)
-	defineColor(color=34,   W=0, B=20,  G=0,   R=0)
-	defineColor(color=35,   W=0, B=30,  G=0,   R=0)
-	defineColor(color=36,   W=0, B=40,  G=0,   R=0)
-	defineColor(color=37,   W=0, B=50,  G=0,   R=0)
-	defineColor(color=38,   W=0, B=60,  G=0,   R=0)
-	defineColor(color=39,   W=0, B=70,  G=0,   R=0)
-	defineColor(color=40,   W=0, B=80,  G=0,   R=0)
-	defineColor(color=41,   W=0, B=90,  G=0,   R=0)
-	defineColor(color=42,   W=0, B=100,  G=0,   R=0)
-	defineColor(color=43,   W=0, B=110,  G=0,   R=0)
-	defineColor(color=44,   W=0, B=120,  G=0,   R=0)
-	defineColor(color=45,   W=0, B=130,  G=0,   R=0)
-	defineColor(color=46,   W=0, B=140,  G=0,   R=0)
-	defineColor(color=47,   W=0, B=150,  G=0,   R=0)
+    // Team Blue
+    defineColor(color=32,   W=0, B=0,   G=0,   R=0)    
+    defineColor(color=33,   W=0, B=10,  G=0,   R=0)
+    defineColor(color=34,   W=0, B=20,  G=0,   R=0)
+    defineColor(color=35,   W=0, B=30,  G=0,   R=0)
+    defineColor(color=36,   W=0, B=40,  G=0,   R=0)
+    defineColor(color=37,   W=0, B=50,  G=0,   R=0)
+    defineColor(color=38,   W=0, B=60,  G=0,   R=0)
+    defineColor(color=39,   W=0, B=70,  G=0,   R=0)
+    defineColor(color=40,   W=0, B=80,  G=0,   R=0)
+    defineColor(color=41,   W=0, B=90,  G=0,   R=0)
+    defineColor(color=42,   W=0, B=100,  G=0,   R=0)
+    defineColor(color=43,   W=0, B=110,  G=0,   R=0)
+    defineColor(color=44,   W=0, B=120,  G=0,   R=0)
+    defineColor(color=45,   W=0, B=130,  G=0,   R=0)
+    defineColor(color=46,   W=0, B=140,  G=0,   R=0)
+    defineColor(color=47,   W=0, B=150,  G=0,   R=0)
 	
-	defineColor(color=20,   W=0, R=50, B=50, G=50)
+    defineColor(color=20,   W=0, R=50, B=50, G=50)
 		
-	[teamColor] = 0
+    [teamColor] = 0
     solid(color=47)
     	
-	here:
-	pause(time=1000)
-	goto(here) 
+here:
+    pause(time=1000)
+    goto(here) 
   
 }
 
