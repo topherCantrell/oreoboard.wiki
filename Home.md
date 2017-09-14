@@ -108,50 +108,50 @@ here:
 }
 
 function [ModeAutonomousRed]() { //   Entering autonomous mode on RED team
-	[teamColor] = 0
-	[x] = [teamColor] + 15
+    [teamColor] = 0
+    [x] = [teamColor] + 15
 	
-	solid(color=[x])
+    solid(color=[x])
 	
-	// Endless loop
-	here:
-	pause(time=5000)
-	goto(here)
+    // Endless loop
+here:
+    pause(time=5000)
+    goto(here)
 }
 
 function [ModeAutonomousBlue]() { //  Entering autonomous mode on BLUE team
-	[teamColor] = 0
-	[x] = [teamColor] + 15
+    [teamColor] = 0
+    [x] = [teamColor] + 15
 	
-	solid(color=[x])
+    solid(color=[x])
 	
-	// Endless loop
-	here:
-	pause(time=5000)
-	goto(here)	
+    // Endless loop
+here:
+    pause(time=5000)
+    goto(here)	
 }
 
 function [ModeTeleop]() { //          Entering teleop mode
 
-  top:
+top:
     [x] = 0    
     [y] = [teamColor]
     
-  loop1:
+loop1:
     solid(color=[y])
     pause(time=250)
     [y] = [y] + 1    
     [x] = [x] + 1
     if([x]<15)
-      goto(loop1)
+        goto(loop1)
       
-  loop2:
+loop2:
     solid(color=[y])
     pause(time=250)
     [y] = [y] - 1
     [x] = [x] - 1
     if([x]>0) 
-      goto(loop2)
+        goto(loop2)
     
     goto(top)
     
