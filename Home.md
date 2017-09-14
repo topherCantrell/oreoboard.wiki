@@ -41,7 +41,7 @@ Other functions are called in response to events sent to the board through the s
 # Example
 
 ```javascript
-// The robot sends these commands:
+// The ROBORIO board sends these serial events:
 // [ModeAutonomousRed]   Entering autonomous mode on RED team
 // [ModeAutonomousBlue]  Entering autonomous mode on BLUE team
 // [ModeTeleop]          Entering teleop mode
@@ -50,12 +50,6 @@ Other functions are called in response to events sent to the board through the s
 // [StopClimb]           Climber stop
 // [ClimbUp]             Climb up
 // [ClimbDown]           Climb down
-
-//                                PROP/NEO
-// Cable to D1 (plate)         is male/female
-// Cable to D2       (NOT USED)
-// Cable to D3 (bottom center) is male/female
-// Cable to D4 (basket doors)  is male/male (and changer if needed)
 
 function init() {
 
